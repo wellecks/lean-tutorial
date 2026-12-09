@@ -1,0 +1,16 @@
+name = "ProofAutomation"
+defaultTargets = ["ProofAutomation"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[require]]
+name = "llmlean"
+git = "https://github.com/cmu-l3/llmlean.git"
+rev = "d3fa3b611a24e048be80252317403ca66ed6eed9"
+
+[[lean_lib]]
+name = "ProofAutomation"
+roots = ["Subset", "Factorial", "MoreExamples", "LeanTutorial"]
